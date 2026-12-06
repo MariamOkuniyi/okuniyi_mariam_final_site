@@ -1,4 +1,4 @@
-name: UI Garden Code Quality Checks
+name: Portfolio CI/CD Pipeline
 
 on:
   push:
