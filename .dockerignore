@@ -31,3 +31,6 @@ yarn-error.log*
 # Docker files not needed inside the image
 Dockerfile
 .dockerignore
+
+# Storybook production build
+storybook-static
