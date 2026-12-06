@@ -1,523 +1,549 @@
-# UI Garden — React Component Library
+# Developer Portfolio — Mariam Okuniyi
 
-**Course:** WEBD-3012 — Business Systems Build and Testing
-**Assignment:** 13 — UI Component Library Code Quality Checks
+A responsive developer portfolio built with React, TypeScript, and reusable UI components. The application showcases my software development projects, technical skills, learning resources, development environment, and professional background in software quality assurance.
+
+The project integrates component-driven development, automated testing, code quality checks, continuous integration, and containerized production deployment.
+
 **Student:** Mariam Okuniyi
 **Institution:** Red River College Polytechnic
+**Program:** Full Stack Web Development
+**Course:** WEBD-3012 — Business Systems Build and Testing
+**Assignment:** 14 — Final Portfolio Website
 
-## Project Overview
+## Project Objectives
 
-UI Garden is a reusable React component library developed using TypeScript, Styled Components, and Storybook.
+- Develop a responsive and professional developer portfolio.
+- Reuse UI components developed in previous assignments.
+- Implement client-side navigation using React Router.
+- Document reusable components using Storybook.
+- Maintain code quality through automated formatting, linting, and testing.
+- Automate continuous integration using GitHub Actions.
+- Deploy a production-ready React application using Docker and Nginx.
 
-Assignment 13 extends the component library developed in Assignment 12 by integrating automated code quality checks into the development and deployment process.
+## Application Features
 
-The project uses Prettier for code formatting, ESLint for static code analysis, Jest for automated testing, Husky for Git pre-commit validation, GitHub Actions for continuous integration, and Docker with Nginx for production deployment.
+- Responsive dark-themed user interface.
+- Five dedicated portfolio pages.
+- Reusable TypeScript UI components.
+- Interactive project category filtering.
+- External project repository links.
+- Technical skills and development tools overview.
+- Curated developer learning resources.
+- Interactive developer font selection.
+- Automated component and application testing.
+- Production deployment using Docker and Nginx.
 
-**GitHub Repository:**
-https://github.com/MariamOkuniyi/okuniyi-ui-garden-assignment13
+## Portfolio Pages
 
-**Application URL:**
-http://localhost:8018
+| Page            | Route              | Description                                                                                |
+| --------------- | ------------------ | ------------------------------------------------------------------------------------------ |
+| Home            | `/`                | Professional introduction, personal background, and areas of expertise.                    |
+| Work            | `/work`            | Portfolio projects, descriptions, technologies, images, and available repository links.    |
+| Skills          | `/skills`          | Programming languages, frameworks, testing technologies, databases, and development tools. |
+| Resources       | `/resources`       | Recommended documentation, tutorials, and developer learning platforms.                    |
+| Developer Setup | `/developer-setup` | Development environment, editor, terminal, font preferences, and development commands.     |
 
 ## Technologies Used
 
-| Technology            | Purpose                                 |
-| --------------------- | --------------------------------------- |
-| React                 | User interface development              |
-| TypeScript            | Type-safe application development       |
-| Styled Components     | Reusable component styling              |
-| Storybook             | Component documentation and development |
-| Jest                  | Automated testing                       |
-| React Testing Library | Testing React components                |
-| Prettier              | Automated code formatting               |
-| ESLint                | Static code quality analysis            |
-| Husky                 | Git pre-commit hooks                    |
-| GitHub Actions        | Continuous integration                  |
-| Docker                | Containerization                        |
-| Nginx                 | Production web server                   |
-| Git and GitHub        | Version control and source code hosting |
+| Technology            | Purpose                                          |
+| --------------------- | ------------------------------------------------ |
+| React 19              | Frontend application development                 |
+| TypeScript 4.9        | Type-safe application development                |
+| Create React App      | Application configuration and build management   |
+| React Router 6        | Client-side navigation                           |
+| Styled Components 6   | Reusable component styling                       |
+| CSS3                  | Responsive application layout and styling        |
+| Storybook 10          | Component documentation and isolated development |
+| Jest                  | Automated testing                                |
+| React Testing Library | Component and application testing                |
+| ESLint                | Static code analysis                             |
+| Prettier              | Consistent code formatting                       |
+| Husky                 | Automated Git pre-commit checks                  |
+| GitHub Actions        | Continuous integration                           |
+| Docker                | Application containerization                     |
+| Nginx                 | Production web server                            |
+| Node.js 24            | JavaScript runtime and build environment         |
+| Git and GitHub        | Version control and source code management       |
 
-## Project Features
+## Reusable Component Library
 
-UI Garden includes reusable React components with customizable properties and styling.
+The portfolio incorporates nine reusable UI components developed in previous assignments. Components are implemented using React, TypeScript, and Styled Components.
 
-The production application provides a component showcase demonstrating different button appearances and states, including primary, success, danger, and disabled buttons.
+| Component   | Description                                                                      |
+| ----------- | -------------------------------------------------------------------------------- |
+| Button      | Reusable interactive button supporting customizable styling and disabled states. |
+| Card        | Reusable content container for displaying projects, skills, and resources.       |
+| Dropdown    | Selectable dropdown used for project category filtering.                         |
+| HeroImage   | Banner component supporting images, titles, and descriptions.                    |
+| Img         | Reusable image component supporting customizable dimensions and styling.         |
+| Label       | Reusable label for form controls and interface elements.                         |
+| RadioButton | Interactive radio selection component used for developer font preferences.       |
+| Table       | Structured presentation of technical skills and development tools.               |
+| Text        | Reusable text component supporting configurable typography and colours.          |
 
-The project also includes automated quality validation, Git commit protection, a GitHub Actions CI workflow, and a Dockerized production build.
+Each component has an associated TypeScript implementation, type definitions, Storybook stories, and automated test files.
+
+## Project Structure
+
+```text
+okuniyi_mariam_final_site/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── .husky/
+├── .storybook/
+├── .vscode/
+├── public/
+│   ├── images/
+│   └── index.html
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   ├── components/
+│   │   ├── Button/
+│   │   ├── Card/
+│   │   ├── Dropdown/
+│   │   ├── HeroImage/
+│   │   ├── Img/
+│   │   ├── Label/
+│   │   ├── RadioButton/
+│   │   ├── Table/
+│   │   └── Text/
+│   ├── data/
+│   │   └── projects.ts
+│   ├── layouts/
+│   │   ├── Footer.tsx
+│   │   └── Navbar.tsx
+│   ├── pages/
+│   │   ├── DeveloperSetup.tsx
+│   │   ├── Home.tsx
+│   │   ├── Resources.tsx
+│   │   ├── Skills.tsx
+│   │   └── Work.tsx
+│   ├── stories/
+│   ├── App.css
+│   ├── App.test.tsx
+│   ├── App.tsx
+│   ├── index.css
+│   ├── index.tsx
+│   └── setupTests.ts
+├── .dockerignore
+├── .gitignore
+├── .prettierignore
+├── .prettierrc.json
+├── Dockerfile
+├── nginx.conf
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
+```
 
 ## Prerequisites
 
-To run this project locally, install:
-
-- Node.js and npm
+- Node.js 24
+- npm
 - Git
-- Docker Desktop
-- Visual Studio Code or another code editor
+- Docker
+- Visual Studio Code or another compatible code editor
 
-For Windows users running Ubuntu through WSL 2, enable Docker Desktop integration with the Ubuntu distribution.
+The application was developed using Visual Studio Code and Ubuntu through Windows Subsystem for Linux (WSL).
 
-## Installation and Setup
+## Installation and Local Development
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/MariamOkuniyi/okuniyi-ui-garden-assignment13.git
+git clone https://github.com/MariamOkuniyi/okuniyi_mariam_final_site.git
 ```
 
-Navigate into the project:
+Navigate to the project directory:
 
 ```bash
-cd okuniyi-ui-garden-assignment13
+cd okuniyi_mariam_final_site
 ```
 
-Install dependencies:
+Install project dependencies:
 
 ```bash
 npm ci
 ```
 
-The installation also initializes Husky through the project's `prepare` script.
-
-Start the React development server:
+Start the development server:
 
 ```bash
 npm start
 ```
 
-The development application is normally available at:
+The default development URL is:
 
 http://localhost:3000
 
-## Docker Production Deployment
+During development, port 3002 was used because the default port was occupied by another application.
 
-The Dockerfile uses a multi-stage build process.
+## Available npm Scripts
 
-**Stage 1 — Node.js**
+| Command                   | Description                                |
+| ------------------------- | ------------------------------------------ |
+| `npm start`               | Starts the React development server.       |
+| `npm run build`           | Creates an optimized production build.     |
+| `npm test`                | Runs automated tests in interactive mode.  |
+| `npm run storybook`       | Starts the Storybook development server.   |
+| `npm run build-storybook` | Generates static Storybook documentation.  |
+| `npm run format`          | Formats project files using Prettier.      |
+| `npm run format:check`    | Checks formatting without modifying files. |
+| `npm run lint`            | Runs ESLint with zero warnings permitted.  |
+| `npm run prepare`         | Initializes Husky Git hooks.               |
 
-The Node.js environment installs project dependencies and compiles the React application into optimized production files.
+## Storybook Documentation
 
-**Stage 2 — Nginx**
+Storybook provides an isolated environment for developing, documenting, and reviewing reusable UI components.
 
-Nginx serves the compiled React application as static production files.
-
-The required Docker working directory is:
-
-```text
-/okuniyi_mariam_ui_garden_build_checks
-```
-
-### Build the Docker image
-
-From the project root, run:
-
-```bash
-docker build -t okuniyi-ui-garden-assignment13 .
-```
-
-### Create and run the container
+Start Storybook:
 
 ```bash
-docker run -d \
-  --name okuniyi_mariam_coding_assignment13 \
-  -p 8018:80 \
-  okuniyi-ui-garden-assignment13
+npm run storybook
 ```
 
-The container uses the required name:
+Default Storybook URL:
 
-```text
-okuniyi_mariam_coding_assignment13
-```
+http://localhost:6006
 
-Docker maps port `8018` on the host computer to port `80` inside the Nginx container.
+During development, Storybook was accessed on port 6007 because port 6006 was occupied.
 
-### Access the application
+The component library contains stories for all nine reusable UI components. Storybook also includes documentation and accessibility addons.
 
-Open:
-
-http://localhost:8018
-
-Or:
-
-http://127.0.0.1:8018
-
-The UI Garden production application should load in the browser.
-
-### Verify the running container
+Generate the static Storybook build:
 
 ```bash
-docker ps
+npm run build-storybook
 ```
 
-### Stop the container
+The generated documentation is stored in the `storybook-static` directory.
+
+The Storybook production build completed successfully.
+
+## Automated Testing
+
+Automated testing is implemented using Jest and React Testing Library.
+
+Tests cover reusable UI components, application rendering, and navigation between portfolio pages.
+
+Run the automated test suite:
 
 ```bash
-docker stop okuniyi_mariam_coding_assignment13
+npm test -- --watchAll=false
 ```
 
-### Restart the container
+### Test Results
 
-```bash
-docker start okuniyi_mariam_coding_assignment13
-```
+| Test Metric  | Result    |
+| ------------ | --------- |
+| Test suites  | 10 passed |
+| Total tests  | 25        |
+| Passed tests | 25        |
+| Failed tests | 0         |
+| Success rate | 100%      |
 
-### Rebuild and replace the container
+Application tests verify the homepage, navigation links, project exploration button, Skills page, Resources page, and Developer Setup page.
 
-After modifying the application, rebuild the Docker image:
+Button tests verify component rendering, click handling, and disabled behaviour.
 
-```bash
-docker build -t okuniyi-ui-garden-assignment13 .
-```
+Manual functional testing was also performed to verify portfolio navigation, project filtering, resource links, and interactive font selection.
 
-Stop and remove the existing container:
-
-```bash
-docker stop okuniyi_mariam_coding_assignment13
-docker rm okuniyi_mariam_coding_assignment13
-```
-
-Start the updated container:
-
-```bash
-docker run -d \
-  --name okuniyi_mariam_coding_assignment13 \
-  -p 8018:80 \
-  okuniyi-ui-garden-assignment13
-```
-
-## Code Quality Checks
-
-The project uses three automated code quality checks.
+## Code Quality and Formatting
 
 ### Prettier
 
-Prettier ensures consistent formatting across the project.
+Prettier maintains consistent formatting throughout the project.
 
-Install Prettier:
-
-```bash
-npm install --save-dev prettier
-```
-
-Format the project:
+Format project files:
 
 ```bash
 npm run format
 ```
 
-Check formatting without modifying files:
+Verify formatting:
 
 ```bash
 npm run format:check
 ```
 
-Prettier configuration is stored in `.prettierrc.json`, while `.prettierignore` identifies excluded files.
-
 ### ESLint
 
-ESLint analyzes JavaScript and TypeScript code for potential problems and coding standard violations.
-
-Run ESLint:
+ESLint identifies potential code quality issues and enforces consistent coding standards.
 
 ```bash
 npm run lint
 ```
 
-The lint script uses:
+The linting configuration extends React App, React App Jest, and Storybook recommended rules.
+
+The application successfully passed formatting and linting checks.
+
+### Husky
+
+Husky integrates automated quality checks into the Git development workflow.
+
+The pre-commit hook executes:
 
 ```bash
-eslint "src/**/*.{js,jsx,ts,tsx}" --max-warnings=0
+npm run format:check
+npm run lint
+npm test -- --watch=false --passWithNoTests=false
 ```
 
-The `--max-warnings=0` option causes the check to fail when ESLint reports warnings.
+These checks prevent commits from being completed when formatting, linting, or automated tests fail.
 
-### Jest Automated Testing
+## Continuous Integration Pipeline
 
-Jest and React Testing Library are used to test the application.
-
-Run the automated tests once without entering watch mode:
-
-```bash
-CI=true npm test -- --watch=false --passWithNoTests=false
-```
-
-The test suite verifies that the UI Garden application renders its heading and reusable button examples, including the disabled button state.
-
-The `CI=true` setting ensures tests execute in continuous integration mode.
-
-### Production Build
-
-Create the optimized production build:
-
-```bash
-npm run build
-```
-
-The generated production files are stored in the `build` directory.
-
-## Husky Pre-commit Hooks
-
-Husky integrates automated checks into the Git commit process.
-
-Install Husky:
-
-```bash
-npm install --save-dev husky
-```
-
-Initialize Husky:
-
-```bash
-npx husky init
-```
-
-The pre-commit configuration is stored in:
-
-```text
-.husky/pre-commit
-```
-
-The hook executes:
-
-```sh
-npm run format:check || exit 1
-npm run lint || exit 1
-CI=true npm test -- --watch=false --passWithNoTests=false || exit 1
-```
-
-Before every normal Git commit, Husky performs the following sequence:
-
-1. Run Prettier formatting validation.
-2. Run ESLint code quality validation.
-3. Execute the automated test suite.
-4. Allow the commit only when every check succeeds.
-
-If any check fails, Husky terminates the process and prevents the commit.
-
-### Demonstrating a Failed Commit
-
-Create a temporary file containing incorrectly formatted JavaScript:
-
-```bash
-printf 'const message="Testing Husky"\n' > husky-test.js
-```
-
-Stage the file:
-
-```bash
-git add husky-test.js
-```
-
-Attempt to commit:
-
-```bash
-git commit -m "test: verify husky blocks invalid formatting"
-```
-
-Prettier should detect the formatting problem, causing Husky to reject the commit.
-
-Remove the temporary file afterward:
-
-```bash
-git restore --staged husky-test.js
-rm husky-test.js
-```
-
-This demonstrates that invalid code cannot pass the normal pre-commit workflow.
-
-### Demonstrating a Successful Commit
-
-When all formatting checks, lint checks, and automated tests pass, Husky allows Git to create the commit.
-
-This provides a consistent quality gate before code is submitted to the repository.
-
-## GitHub Actions — Continuous Integration
-
-GitHub Actions provides an additional layer of automated quality validation.
-
-The workflow configuration is located at:
+The GitHub Actions workflow is defined in:
 
 ```text
 .github/workflows/ci.yml
 ```
 
-**Workflow name:** UI Garden Code Quality Checks
+The workflow is named **Portfolio CI/CD Pipeline** and runs automatically on push and pull request events.
 
-The workflow is triggered when code is pushed to GitHub or a pull request is created.
+The pipeline performs the following operations:
 
-It executes the following steps:
+1. Checks out the repository.
+2. Configures Node.js 24.
+3. Installs dependencies using `npm ci`.
+4. Verifies formatting using Prettier.
+5. Performs static code analysis using ESLint.
+6. Executes automated tests.
+7. Generates the production React build.
 
-1. Check out the repository.
-2. Configure Node.js 24.
-3. Install dependencies using `npm ci`.
-4. Run Prettier formatting validation.
-5. Run ESLint code quality checks.
-6. Execute Jest automated tests.
-7. Build the React production application.
-
-The workflow reports a successful result only when every required step completes successfully.
-
-If a step fails, GitHub Actions marks the workflow as failed and provides diagnostic logs.
-
-This ensures that automated checks are executed on GitHub even if local Git hooks are bypassed.
-
-A failed workflow is visible in the repository's Actions tab. Branch protection rules can additionally be configured to require successful checks before pull requests are merged.
-
-**GitHub Actions:**
-https://github.com/MariamOkuniyi/okuniyi-ui-garden-assignment13/actions
-
-## Git and GitHub Version Control
-
-Git was used throughout development to track changes to the application, code quality configuration, Docker setup, and CI/CD workflow.
-
-### Initialize the Git repository
-
-```bash
-git init
-```
-
-### Check repository status
-
-```bash
-git status
-git status --short
-```
-
-### Stage changes
-
-Stage all relevant project changes:
-
-```bash
-git add .
-```
-
-Or stage specific files:
-
-```bash
-git add package.json
-git add Dockerfile
-git add .github/workflows/ci.yml
-```
-
-### Commit changes
-
-```bash
-git commit -m "commit message"
-```
-
-### View commit history
-
-```bash
-git log --oneline
-git log --oneline -5
-```
-
-### Rename the branch
-
-```bash
-git branch -M main
-```
-
-### Connect the GitHub repository
-
-```bash
-git remote add origin https://github.com/MariamOkuniyi/okuniyi-ui-garden-assignment13.git
-```
-
-### Verify the remote
-
-```bash
-git remote -v
-```
-
-### Push the initial branch
-
-```bash
-git push -u origin main
-```
-
-### Push subsequent commits
-
-```bash
-git push origin main
-```
-
-### Verify the repository root
-
-```bash
-git rev-parse --show-toplevel
-```
-
-### View tracked workflow files
-
-```bash
-git ls-files .github/workflows/ci.yml
-```
-
-### Verify committed workflow files
-
-```bash
-git ls-tree -r --name-only HEAD .github/workflows
-```
-
-## Development Commit History
-
-The project was developed through incremental Git commits.
-
-| Commit Message                                  | Purpose                                  |
-| ----------------------------------------------- | ---------------------------------------- |
-| `chore: initialize assignment 13 project`       | Initialize the Assignment 13 project     |
-| `chore: configure prettier formatting checks`   | Add Prettier configuration               |
-| `chore: configure eslint quality checks`        | Configure ESLint validation              |
-| `chore: add husky pre-commit quality checks`    | Add automated Git commit checks          |
-| `build: configure production docker deployment` | Configure the Docker production build    |
-| `ci: add github actions quality checks`         | Implement the GitHub Actions workflow    |
-| `feat: add UI Garden component showcase`        | Create the production component showcase |
-
-Each successful commit provides a record of the project's development and implementation milestones.
-
-## Testing and Verification
-
-The completed project can be verified using the following commands.
-
-**Prettier:**
-
-```bash
-npm run format:check
-```
-
-**ESLint:**
-
-```bash
-npm run lint
-```
-
-**Jest:**
+The automated testing command used by the pipeline is:
 
 ```bash
 CI=true npm test -- --watch=false --passWithNoTests=false
 ```
 
-**Production build:**
+GitHub Actions workflow runs for the portfolio implementation and Docker deployment commits completed successfully.
+
+The pipeline automates application validation and production build generation. Production deployment is performed separately using Docker.
+
+## Docker Production Deployment
+
+The application uses a multi-stage Docker build to create and serve an optimized React production application.
+
+### Docker Configuration
+
+| Configuration           | Value                                |
+| ----------------------- | ------------------------------------ |
+| Build image             | `node:24-alpine`                     |
+| Production image        | `nginx:alpine`                       |
+| Build working directory | `/okuniyi_mariam_final_site`         |
+| Docker image name       | `okuniyi_mariam_final_site`          |
+| Container name          | `okuniyi_mariam_coding_assignment14` |
+| Host port               | `5575`                               |
+| Container port          | `80`                                 |
+| Production server       | Nginx                                |
+
+### Docker Build Architecture
+
+The first stage installs project dependencies and compiles the React application using Node.js.
+
+The second stage copies the compiled production files into Nginx and serves the application without requiring the React development server.
+
+This separates the application build environment from the production runtime.
+
+### Build the Docker Image
 
 ```bash
-npm run build
+docker build -t okuniyi_mariam_final_site .
 ```
 
-**Docker container:**
+### Create and Run the Docker Container
+
+```bash
+docker run -d --name okuniyi_mariam_coding_assignment14 -p 5575:80 okuniyi_mariam_final_site
+```
+
+### Verify the Running Container
 
 ```bash
 docker ps
 ```
 
-**Git commit history:**
+### Production Application URL
+
+http://localhost:5575
+
+The Docker image was built successfully, the required container was created, and the production homepage was verified on port 5575.
+
+### Container Management
+
+Stop the container:
 
 ```bash
-git log --oneline
+docker stop okuniyi_mariam_coding_assignment14
 ```
 
-**GitHub Actions:**
+Restart the existing container:
 
-Open the Actions tab in the GitHub repository and review the latest workflow run.
+```bash
+docker start okuniyi_mariam_coding_assignment14
+```
 
-Successful verification demonstrates that code
+Remove the stopped container:
+
+```bash
+docker rm okuniyi_mariam_coding_assignment14
+```
+
+### Nginx Configuration
+
+The custom `nginx.conf` file supports React Router client-side navigation.
+
+```nginx
+server {
+    listen 80;
+    server_name localhost;
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+```
+
+The fallback configuration allows React Router to handle application routes when users directly access or refresh portfolio pages.
+
+### Docker Ignore Configuration
+
+The `.dockerignore` file excludes unnecessary files and generated directories from the Docker build context, including:
+
+- `node_modules`
+- `build`
+- `storybook-static`
+- `coverage`
+- `.git`
+- Environment files
+- Log files
+- Editor configuration files
+
+## Version Control and Git Workflow
+
+Git and GitHub were used to manage source code, track implementation changes, and trigger automated continuous integration checks.
+
+The project was initialized from the Assignment 13 component library and extended with additional reusable components from Assignment 12.
+
+### Initial Repository Setup
+
+```bash
+mkdir -p ~/WEBD-3012/Assignment14
+
+cd ~/WEBD-3012/Assignment14
+
+git clone https://github.com/MariamOkuniyi/okuniyi-ui-garden-assignment13.git okuniyi_mariam_final_site
+
+cd okuniyi_mariam_final_site
+
+git remote remove origin
+
+git remote add origin https://github.com/MariamOkuniyi/okuniyi_mariam_final_site.git
+```
+
+### Portfolio Implementation Commit
+
+```bash
+git add .
+
+git diff --cached --stat
+
+git commit -m "feat: implement developer portfolio with reusable components and automated tests"
+
+git push -u origin main
+```
+
+### Docker Deployment Commit
+
+```bash
+git add Dockerfile nginx.conf .dockerignore
+
+git commit -m "feat: configure production Docker deployment on port 5575"
+
+git push
+```
+
+### CI Workflow Update Commit
+
+```bash
+git add .github/workflows/ci.yml
+
+git commit -m "chore: rename CI workflow for final portfolio"
+
+git push
+```
+
+### Repository Status Verification
+
+```bash
+git status
+```
+
+### Development Milestones
+
+| Commit ID | Description                                                                |
+| --------- | -------------------------------------------------------------------------- |
+| `6212ad3` | Implemented developer portfolio, reusable components, and automated tests. |
+| `6d84397` | Configured production Docker deployment on port 5575.                      |
+| `4405298` | Updated the GitHub Actions workflow name.                                  |
+
+## Project Validation
+
+| Validation Activity              | Result                   |
+| -------------------------------- | ------------------------ |
+| React development server         | Successful               |
+| Local application navigation     | Successful               |
+| Interactive project filtering    | Successful               |
+| Developer font selection         | Successful               |
+| Automated testing                | 25 tests passed          |
+| Prettier formatting checks       | Passed                   |
+| ESLint code quality checks       | Passed                   |
+| Husky pre-commit checks          | Verified                 |
+| Storybook development server     | Successful               |
+| Storybook production build       | Successful               |
+| GitHub Actions quality checks    | Passed for verified runs |
+| Docker image build               | Successful               |
+| Docker container creation        | Successful               |
+| Production homepage on port 5575 | Verified                 |
+
+## Future Improvements
+
+- Complete the remaining project screenshots and repository links.
+- Expand automated test coverage for interactive portfolio features.
+- Improve accessibility through additional accessibility testing.
+- Review and address dependency security advisories.
+- Expand the portfolio with additional software development and software testing projects.
+
+## GitHub Repository
+
+Source code:
+
+https://github.com/MariamOkuniyi/okuniyi_mariam_final_site
+
+GitHub Actions:
+
+https://github.com/MariamOkuniyi/okuniyi_mariam_final_site/actions
+
+## Author
+
+**Mariam Okuniyi**
+
+Full Stack Web Developer and Software QA Engineer
+
+Full Stack Web Development — Red River College Polytechnic
+
+GitHub: https://github.com/MariamOkuniyi
+
+## Acknowledgements
+
+This project was developed as part of the WEBD-3012 Business Systems Build and Testing course at Red River College Polytechnic.
+
+The application builds upon reusable component development, automated testing, code quality management, continuous integration, and Docker deployment practices implemented throughout the course.
