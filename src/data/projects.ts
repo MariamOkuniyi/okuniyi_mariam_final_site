@@ -57,17 +57,17 @@ export const projects: Project[] = [
     description:
       'A Ruby on Rails application for managing customer information using database models and an administrative interface.',
     image: '/images/crm.png',
-    link: '',
+    link: 'https://github.com/MariamOkuniyi/customer_relation_manager',
     technologies: ['Ruby', 'Ruby on Rails', 'ActiveRecord', 'ActiveAdmin'],
     category: 'Full Stack',
   },
   {
     id: 6,
-    title: 'SQLite CRUD Application',
+    title: 'CareSpot — SQLite CRUD Application',
     description:
       'A Python database application demonstrating create, read, update, and delete operations with SQLite and Pandas.',
     image: '/images/sqlite-crud.png',
-    link: '',
+    link: 'https://github.com/MariamOkuniyi/carespot',
     technologies: ['Python', 'SQLite', 'Pandas'],
     category: 'Backend',
   },
