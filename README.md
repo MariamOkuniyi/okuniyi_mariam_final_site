@@ -494,6 +494,7 @@ git status
 | `6212ad3` | Implemented developer portfolio, reusable components, and automated tests. |
 | `6d84397` | Configured production Docker deployment on port 5575.                      |
 | `4405298` | Updated the GitHub Actions workflow name.                                  |
+| `ca3423a` | Completed project screenshots and updated repository links.                |     |
 
 ## Project Validation
 
@@ -516,7 +517,7 @@ git status
 
 ## Future Improvements
 
-- Complete the remaining project screenshots and repository links.
+- Add a repository link for the Flask and Dash project.
 - Expand automated test coverage for interactive portfolio features.
 - Improve accessibility through additional accessibility testing.
 - Review and address dependency security advisories.
